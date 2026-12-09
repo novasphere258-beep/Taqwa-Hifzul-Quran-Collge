@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TAQWA HIFZUL QURAN COLLEGE</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f8f7;
+      color: #18332d;
+    }
+    header {
+      background: #075b43;
+      color: white;
+      padding: 28px 15px;
+      text-align: center;
+    }
+    header h1 { margin: 0; font-size: 28px; }
+    header p { margin-bottom: 0; }
+    nav {
+      background: #063d30;
+      padding: 15px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 8px;
+      display: inline-block;
+    }
+    .hero {
+      padding: 65px 20px;
+      text-align: center;
+      background: linear-gradient(135deg,#e5f5eb,#ffffff);
+    }
+    .hero h2 { font-size: 32px; }
+    .btn {
+      display: inline-block;
+      background: #087b56;
+      color: white;
+      padding: 13px 24px;
+      border-radius: 7px;
+      text-decoration: none;
+    }
+    section {
+      max-width: 1050px;
+      margin: auto;
+      padding: 35px 20px;
+      text-align: center;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+      gap: 18px;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 3px 12px #00000012;
+    }
+    footer {
+      background: #063d30;
+      color: white;
+      padding: 25px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>TAQWA HIFZUL QURAN COLLEGE</h1>
+  <p>Islamic Values • Modern Education</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#academics">Academics</a>
+  <a href="#admission">Admission</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+  <h2 id="welcome">২০২৭ শিক্ষাবর্ষে ভর্তি চলছে</h2>
+  <p>হিফজুল কুরআন ও আধুনিক শিক্ষার সমন্বয়ে আদর্শ শিক্ষা প্রতিষ্ঠান</p>
+  <a href="#admission" class="btn">Admission Open 2027</a>
+  <p>
+    <button onclick="changeLanguage('bn')">বাংলা</button>
+    <button onclick="changeLanguage('en')">English</button>
+  </p>
+</div>
+
+<section id="about">
+  <h2>About Our Institution</h2>
+  <p>
+    TAQWA HIFZUL QURAN COLLEGE is dedicated to
+    Quranic education, modern learning and
+    moral character development.
+  </p>
+</section>
+
+<section id="academics">
+  <h2>Our Educational Programmes</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Hifzul Quran</h3>
+      <p>Planned three-year Hifz programme.</p>
+    </div>
+    <div class="card">
+      <h3>Modern Education</h3>
+      <p>Primary curriculum-based learning.</p>
+    </div>
+    <div class="card">
+      <h3>Residential Facilities</h3>
+      <p>Safe and disciplined learning environment.</p>
+    </div>
+  </div>
+</section>
+
+<section id="admission">
+  <h2>Admission Open 2027</h2>
+  <p>ভর্তি সংক্রান্ত তথ্যের জন্য যোগাযোগ করুন।</p>
+  <a class="btn" href="#contact">Contact Us</a>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>Banganur Bhavan, Kaukepara, Deganga</p>
+  <p>North 24 Parganas, West Bengal</p>
+  <p>Phone: 03216-242022</p>
+</section>
+
+<footer>
+  <p>© 2027 TAQWA HIFZUL QURAN COLLEGE</p>
+  <p>All Rights Reserved.</p>
+</footer>
+
+<script>
+function changeLanguage(lang) {
+  document.getElementById("welcome").textContent =
+    lang === "bn"
+      ? "২০২৭ শিক্ষাবর্ষে ভর্তি চলছে"
+      : "Admissions Open for 2027";
+  document.documentElement.lang = lang;
+}
+</script>
+
+</body>
+</html>
